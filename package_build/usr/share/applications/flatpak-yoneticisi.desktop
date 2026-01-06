@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Flatpak Yöneticisi
+Exec=flatpak-yoneticisi
+Icon=system-software-install
+Type=Application
+Categories=System;Settings;
+Terminal=false

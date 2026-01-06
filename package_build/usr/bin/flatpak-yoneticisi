@@ -1,0 +1,2 @@
+#!/bin/bash
+python3 /usr/share/flatpak-yoneticisi/flatpakyon.py "$@"
